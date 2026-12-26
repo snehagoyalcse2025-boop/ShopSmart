@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopSmart - Business Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ShopSmart</h1>
+        <p>Smart Management for Your Business</p>
+    </header>
+
+    <main>
+        <h2>Dashboard</h2>
+
+        <section class="cards">
+            <div class="card">
+                <h3>Total Products</h3>
+                <p id="products">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Sales</h3>
+                <p id="sales">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Low Stock Items</h3>
+                <p id="stock">0</p>
+            </div>
+        </section>
+
+        <section class="inventory">
+            <h2>Inventory Management</h2>
+            <input type="text" id="productName"
+                placeholder="Enter product name">
+            <input type="number" id="quantity"
+                placeholder="Enter quantity">
+            <input type="number" id="price"
+placeholder="Enter price">
+            <button onclick="addProduct()">Add Product</button>
+
+            <ul id="productList"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
